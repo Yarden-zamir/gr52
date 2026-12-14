@@ -15,25 +15,37 @@ The site is built from [trek-site-template](https://github.com/Yarden-zamir/trek
 
 ## This repo
 
-- `trek.json`: the trek's config. It sets the route, the places, Hebrew as the default language, the story (`yarden-zamir`) and the editors.
+- `trek.json`: the trek's config. It sets the route, the places, Hebrew as the default language, and the story (`yarden-zamir`).
 - `content.yaml`: the plan's text, in English and Hebrew.
 - `log/yarden-zamir/log.yaml`: the trail story, with its days, tips, reference sections and picture captions.
 - `walked.json`: where the walk left the plan. `tools/walked.py` rebuilds the GPX as walked from it and from `research/plan.gpx`.
 - `site/`: the built site. `site/GR52_all-in-one.gpx` is the route as walked.
-- `src/`, `site/*.js`, `tools/`, `uploader/`, `container/`, `compose.yml`: these come from the template. Change them there, then copy them here.
+- `src/` and `tools/` build and check the site. The browser runs `site/map.js`, `site/trip.js` and `site/log.js`.
 
-The pictures, videos and page edits live on the server, not in git. The editors add and edit them on the page after signing in with GitHub. `uv run tools/log_pull.py` folds the page edits back into `log.yaml`.
+## Trip log
+
+Open [the trail story](https://gr52.yarden-zamir.com/). The original photo links and downloads still work.
+
+Everyone can read the log. Family members with `use` on the site card can sign in at the foot of the page.
+
+- Select a pencil to edit the current language. Choose **Save** to publish.
+- Choose **Upload pictures** for photos, videos or a Google Photos ZIP. The date and location come from the file or its sidecar.
+- Hold a picture or right-click it to edit its caption, set its location, choose a cover or hide it.
+- To insert an undated picture, open the day’s editor and choose **Add a picture**.
+
+Open the pages and pictures online before a trip. The browser keeps a local copy for offline use when storage permits.
+Edits and uploads require a connection. See [the deployment notes](kitshn.md) for limits and local tests.
 
 ## Update the site
 
 ```sh
-uv run tools/log_pull.py   # first, so that the edits made on the page are not lost
-uv run src/build.py        # rebuild site/ from the data files
-uv run tools/links.py      # check the links and references
-git push                   # main deploys with KitSHn
+uv run tools/log_pull.py   # copy published edits into the journal before manual changes
+uv run src/build.py
+uv run tools/links.py
+kitshn check
 ```
 
-`kitshn.md` has the deploy notes.
+Review the journal diff and include the rebuilt `site/` files in the same change.
 
 ## License
 

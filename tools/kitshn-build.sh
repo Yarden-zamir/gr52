@@ -1,7 +1,5 @@
 #!/bin/sh
-# kitshn 2 build (kitshn.config.ts): the trip log is frozen. The uploader of KitSHn 1 ended on 2026-10-28, and its
-# photos live as release assets of this repo. This script puts them into site/log/yarden-zamir/, after a check of
-# their SHA256 sums, so the static site keeps showing the log. Nobody can add photos any more.
+# Restore the original log at its permanent URLs. New media lives in Active Site uploads.
 set -eu
 base=https://github.com/Yarden-zamir/gr52/releases/download/trip-log-2026-10-28
 work=$(mktemp -d)
