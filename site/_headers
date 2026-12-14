@@ -1,4 +1,3 @@
-# kitshn 2 reads this file for the response headers of the static site (K-805); the old Caddyfile did the same.
 # Cloudflare allows one splat (*) per URL pattern, so the log rules name the one user.
 /*.gpx
   Content-Disposition: attachment

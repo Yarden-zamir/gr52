@@ -2,7 +2,6 @@
   "slug": "gr52",
   "name": "GR52 Bivouac Dossier",
   "shortName": "GR52",
-  "auth": true,
   "description": "Seven-day bivouac plan for the GR52 from Saint-Dalmas-Valdeblore to Menton, 12 to 18 September 2026.",
   "names": {
     "en": "GR52 + a tent · the plan",
@@ -16,10 +15,6 @@
   "analytics": "G-QWT107CCNB",
   "comments": {"repo": "Yarden-zamir/gr52", "repoId": "R_kgDOUObtNA", "category": "Announcements", "categoryId": "DIC_kwDOUObtNM4DG5lp"},
   "story": "yarden-zamir",
-  "editors": [
-    "Yarden-zamir",
-    "ayeletamir30-code"
-  ],
   "gpx": "site/GR52_all-in-one.gpx",
   "timezone": "Europe/Paris",
   "plannedStart": 8,
