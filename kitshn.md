@@ -44,7 +44,9 @@ Use **Add a picture** to insert a photo, then select **Save**. If another editor
 
 ## Local checks
 
-Use Chrome, uv and the kitshn CLI. From this directory, start a disposable local copy.
+Use Chrome, uv and the kitshn CLI. On a fresh checkout, run `sh tools/kitshn-build.sh` first.
+The two archives total about 1.23 GB. Without the archived index and edits, the editor stays locked.
+Start a disposable local copy from this directory.
 
 ```sh
 uv run src/build.py
@@ -52,8 +54,6 @@ uv run tools/links.py --no-net
 kitshn check
 kitshn try --no-build --port 8787
 ```
-
-For the historical photos, run `sh tools/kitshn-build.sh` once before the local preview. The two downloads total about 1.23 GB.
 
 In a second terminal, run `uv run tools/check_journal.py --port 8787`.
 The test writes sample data to the disposable copy and checks desktop English and mobile Hebrew.
