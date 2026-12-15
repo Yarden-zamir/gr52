@@ -13,6 +13,8 @@ The site of our GR52 walk across the Mercantour, from Saint-Dalmas-Valdeblore to
 
 The site is built from [trek-site-template](https://github.com/Yarden-zamir/trek-site-template). Its README explains the features, the build and the configuration.
 
+[Start a new trek](https://github.com/Yarden-zamir/trek-site-template#start-a-new-trek) from the shared template.
+
 ## This repo
 
 - `trek.json`: the trek's config. It sets the route, the places, Hebrew as the default language, and the story (`yarden-zamir`).
